@@ -97,7 +97,7 @@ We would like to recognise those who have contributed to Mythic Framework throug
 * Tyh
 * DrBooly (Van Man)
 * Artmines — Past framework updates and refinements.
-* Str1de - past UI redesigns and improvements.
+* Str1de - Past UI redesigns and improvements.
 * Hollow — Statebag spam fix identification.
 * notdroid — Issues identifying and bug fix contributions.
 * Nerxa — Anti-ghosting fixes and improvements
