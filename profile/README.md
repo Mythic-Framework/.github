@@ -76,8 +76,8 @@ You may:
 
 ## 🌐 Community
 
-* 💬 Discord: https://discord.gg/N2JARAe8Rp
-* 🌍 Docs: https://mythicframework.mintlify.app/
+* 💬 Discord: https://discord.gg/XWYFxU93Tx
+* 🌍 Docs: Updated docs link coming soon.
 
 ---
 
@@ -89,18 +89,20 @@ You may:
 
 ---
 
-## 👥 Contributors
+## 👥 Contributors & Acknowledgements
 
-Special thanks to everyone who has contributed to Mythic Framework:
+We would like to recognise those who have contributed to Mythic Framework throught out its development, both past and present.
 
 * Treyyyy
 * Tyh
 * DrBooly (Van Man)
-* Artmines — Daily updates and refinements
-* Str1de - ui redesigns and improvements
-* Hollow — Statebag spam fix identification
-* notdroid — Issues identification and fix contributions
+* Artmines — Past framework updates and refinements.
+* Str1de - past UI redesigns and improvements.
+* Hollow — Statebag spam fix identification.
+* notdroid — Issues identifying and bug fix contributions.
 * Nerxa — Anti-ghosting fixes and improvements
+
+Special thanks to all other contributors and community members  who have helped shape Mythic Framework into what it is today.
 
 ##### AND MANY OTHERS
 
